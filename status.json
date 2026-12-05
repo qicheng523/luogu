@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:11:25+08:00",
+  "updated_at": "2026-12-05T11:16:14+08:00",
   "week": "w4",
   "week_range": {
     "start": "2026-11-30",
@@ -31,11 +31,12 @@
     "ok": false
   },
   "english": {
+    "checked": false,
     "days": 0,
     "target": 5,
     "dates": [],
     "speak": 0,
-    "ok": false
+    "ok": true
   },
   "g0": 6,
   "ac_total": 23,
@@ -44,7 +45,7 @@
     "done": 0,
     "todo": 3
   },
-  "commits": 54,
+  "commits": 55,
   "ahead": "0",
   "evidence": 32,
   "timed": 0,
