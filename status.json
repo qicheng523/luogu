@@ -1,54 +1,39 @@
 {
-  "updated_at": "2026-11-28T21:51:54+08:00",
-  "week": "w3",
+  "updated_at": "2026-12-05T11:11:25+08:00",
+  "week": "w4",
   "week_range": {
-    "start": "2026-11-23",
-    "end": "2026-11-29"
+    "start": "2026-11-30",
+    "end": "2026-12-06"
   },
-  "mode": "normal",
+  "mode": "reduced",
   "weekly_hour_limit": 22,
   "weekly_hour_note": "R9 净专注上限；reduced 为置换、不增量",
   "milestone": {
     "id": "G1",
     "name": "语法",
     "deadline": "2026-12-06",
-    "days_left": 8,
+    "days_left": 1,
     "status": "in_progress"
   },
   "algo": {
-    "week": "w3",
-    "target": 6,
-    "done": 4,
-    "ids": [
-      "P5728",
-      "P1614",
-      "P1161",
-      "P5732",
-      "P5733",
-      "P5015"
-    ],
-    "done_ids": [
-      "P5728",
-      "P1614",
-      "P1161",
-      "P5732"
-    ],
-    "check_pass": 10,
-    "check_total": 12
+    "week": "w4",
+    "target": 4,
+    "done": 0,
+    "ids": [],
+    "done_ids": [],
+    "check_pass": 6,
+    "check_total": 6
   },
   "tools": {
     "count": 0,
     "files": [],
-    "expected": "books.c",
+    "expected": "swap.c",
     "ok": false
   },
   "english": {
-    "days": 2,
+    "days": 0,
     "target": 5,
-    "dates": [
-      "2026-11-26",
-      "2026-11-27"
-    ],
+    "dates": [],
     "speak": 0,
     "ok": false
   },
@@ -59,7 +44,7 @@
     "done": 0,
     "todo": 3
   },
-  "commits": 53,
+  "commits": 54,
   "ahead": "0",
   "evidence": 32,
   "timed": 0,
