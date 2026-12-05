@@ -1,17 +1,30 @@
 #include <stdio.h>
 
-#define TRASH 10 // 10 minutes
-#define SCHOOL 8 // 8:00 a.m
+#define LITTER 10
+#define TIME 8
 
 int main(void)
 {
     int s, v;
-    scanf("%d %d", &s, &v);
-    int minutes = 0;
-    minutes = (s + v + 1) / v;
-    int start = 0;
-    if (minutes + TRASH >= SCHOOL * 60)
+    if (scanf("%d %d", &s, &v) != 2)
     {
-        start = SCHOOL - minutes - TRASH;
+        return 1;
     }
+    int time = (s + v - 1) / v;
+    int total = 0;
+    if (LITTER + time < TIME * 60)
+    {
+        total = TIME * 60 - LITTER - time;
+        printf("%02d:%02d\n", total / 60, total % 60);
+    }
+    else if (LITTER + time == TIME * 60)
+    {
+        printf("00:00\n");
+    }
+    else
+    {
+        total = (TIME + 24) * 60 - LITTER - time;
+        printf("%02d:%02d\n", total / 60, total % 60);
+    }
+    return 0;
 }
