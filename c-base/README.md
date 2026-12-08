@@ -3,6 +3,13 @@
 规则：每题「三问一图」（见 `notes/_template.md`），无指针图不 commit；编译用
 `bash ~/dsh_workstation/check.sh 源文件.c`（ASan 零告警零泄漏）。
 
+**目录与台账（2026-12-05 定，`check.sh w5` 按这个核对）**：
+
+- 代码：`c-base/lc<号>-<短名>/main.c`，例 `c-base/lc203-remove_elements/main.c`
+- 台账：`notes/lc<号>.md`，四问「一图」必填
+- 提交：`c-base: LC<号> <题名>`
+- 进度：`bash ~/dsh_workstation/check.sh w5` 的「C 底座」段；下面勾选框只是备忘，以文件为准
+
 ## 链表 6 题（先做）
 
 - [ ] 203 移除链表元素（dummy 头、prev、free）

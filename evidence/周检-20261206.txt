@@ -1,0 +1,42 @@
+== w4（reduced 模式，2026-11-30 ~ 2026-12-06）==
+== G0 六证（linux/gpp/git/洛谷/CF/牛客）==
+  [PASS] G0-linux  20261110-g0-linux.png
+  [PASS] G0-gpp  20261110-g0-gpp.png
+  [PASS] G0-git  20261110-g0-git.png
+  [PASS] G0-luogu  20261110-g0-luogu.png
+  [PASS] G0-cf  20261110-g0-cf.png
+  [PASS] G0-nowcoder  20261110-g0-nowcoder.png
+== w4 六题（目标 4）==
+  [--]   本周标 SKIP：不核对 Luogu 题，不记 FAIL（w4 的计划见 weeks.conf 注释）
+== 三问台账（A1/A2/A3 各一行有字 = 可判独立；不计入 12 项）==
+  [--]   本周无固定题单，跳过
+== 二刷台账（redo/ 下每个目录 = 一条重写，不计入 12 项）==
+  [REDO] p5707-retry      有源码
+  [REDO] p5719-retry      有源码
+  [REDO] p5723-retry      有源码
+  错题本待二刷 0 条 / 已开二刷目录 3 个
+  另有 3 道限时/加练题（不计入上面 12 项）
+== 扩展项（单独计分，不计入上面 12 项）==
+  [SKIP] 英语       已撤出周检（weeks.conf english=off，2026-12-05 决定）
+  [PASS] 限时赛截图   已归档 3 张
+  [SKIP] 读书       已停止（weeks.conf reading=off，2026-12-05 决定）
+  扩展项 1 / 1
+----------------------------------------
+通过 6 / 6
+（w4 标 SKIP：只核对 G0；本周不算达标也不算失败）
+
+== verify-status 摘要（自动追加）==
+== 实时状态 ==
+  今天        2026-12-06 17:20 星期日
+  本周        w4（reduced 模式，2026-11-30 ~ 2026-12-06）
+  check.sh    通过 6 / 12（G0 6/6）
+  累计 AC     23 题（evidence/*-ac.png）
+  三问        23 / 23
+  commit      65（ahead 0）
+  二刷        3 完成 / 0 待办
+  英语        已停检（english=off，2026-12-05 撤出周检）
+  工具        已停检（reading=off，2026-12-05 停止读书任务）
+  证据        40 份（限时截图 3 张）
+  距 G1       0 天
+
+提示：--check 与快照比对；--snapshot 把当前值落盘成新基线（周检后跑）。
